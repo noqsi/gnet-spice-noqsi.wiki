@@ -5,7 +5,7 @@ This tutorial assumes you know how to draw circuits in gschem. If not, start wit
 [this one](http://ngspice.sourceforge.net/docs/ngspice-manual.pdf).
 
 Here's a simple circuit, drawn in gschem. The symbols are standard gEDA symbols (vac-1, coil-1, capacitor-1, and resistor-1). The coil, capacitor, and resistor instances have **value** attributes attached.
-![Schematic](HelloWorld.png)
+![Schematic](https://github.com/noqsi/gnet-spice-noqsi/blob/master/tutorial/Images/HelloWorld.png)
 It also has a multiline *toplevel* attribute:
 
 ```
@@ -46,7 +46,7 @@ ngspice HelloWorld.cir
 
 shows this plot.
 
-![Output](dB.tiff)
+![Output](https://github.com/noqsi/gnet-spice-noqsi/blob/master/tutorial/Images/dB.jpg)
 
 You'll have to type `quit` at the `ngspice ->` prompt to get back to the command shell. You could put this in the `.control` section above, but then it would just flash the plot at you and close it.
 
