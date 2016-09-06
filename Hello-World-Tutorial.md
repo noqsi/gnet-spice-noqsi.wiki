@@ -1,6 +1,6 @@
 # Getting started using gschem and spice-noqsi to simulate circuits in ngspice
 
-This tutorial assumes you know how to draw circuits in gschem. If not, start with the
+[This tutorial](https://github.com/noqsi/gnet-spice-noqsi/tree/master/tutorial/HelloWorld) assumes you know how to draw circuits in gschem. If not, start with the
 [gschem warmup](http://wiki.geda-project.org/geda:gschem_warmup). You'll also need some understanding of ngspice. There are several ngspice tutorials available, for example 
 [this one](http://ngspice.sourceforge.net/docs/ngspice-manual.pdf).
 
