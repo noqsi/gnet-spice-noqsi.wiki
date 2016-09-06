@@ -1,5 +1,5 @@
 # Simulating a printed circuit project with spice-noqsi and ngspice
-The project here is a simple broadband amplifier board. I've organized it in three directories:
+The project [here](https://github.com/noqsi/gnet-spice-noqsi/tree/master/tutorial/BBamp) is a simple broadband amplifier board. I've organized it in three directories:
 
 * `Schematic` for the board schematics
 * `Symbols` for custom symbols
