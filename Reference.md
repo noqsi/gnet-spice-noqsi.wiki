@@ -57,9 +57,9 @@ unknown | ? %pinseq value@ model-name@ spice-args@
 AOP-Standard | X? %pinseq model-name@
 BATTERY | V? #1 #2 spice-args@
 SPICE-cccs | F? #1 #2 V? value@
- | V? #3 #4 DC 0
+| | V? #3 #4 DC 0
 SPICE-ccvs | H? #1 #2 V? value@
- | V? #3 #4 DC 0
+| | V? #3 #4 DC 0
 directive | value@
 include | *
 options | .OPTIONS value@
@@ -90,11 +90,11 @@ NMOS_TRANSISTOR | M? %pinseq model-name@ spice-args@ l= w= as= ad= pd= ps= nrd= 
 PMOS_TRANSISTOR | M? %pinseq model-name@ spice-args@ l= w= as= ad= pd= ps= nrd= nrs= temp= ic= m=
 RESISTOR | R? %pinseq value@ model-name@ spice-args@ w= l= area= temp=
 DUAL_OPAMP | X1? #3 #2 #8 #4 #1 model-name@
- | X2? #5 #6 #8 #4 #7 model-name@
+| | X2? #5 #6 #8 #4 #7 model-name@
 QUAD_OPAMP | X1? #3 #2 #11 #4 #1 model-name@
- | X2? #5 #6 #11 #4 #7 model-name@
- | X3? #10 #9 #11 #4 #8 model-name@
- | X4? #12 #13 #11 #4 #14 model-name@
+| | X2? #5 #6 #11 #4 #7 model-name@
+| | X3? #10 #9 #11 #4 #8 model-name@
+| | X4? #12 #13 #11 #4 #14 model-name@
 model | * refdes@
 
 The **include**, **spice-IO**, **INPUT**, **OUTPUT**, and **model** devices simply produce comments. Their functions are more indirect. The spice-noqsi backend does not currently handle the model= attribute the way earlier backends did.
