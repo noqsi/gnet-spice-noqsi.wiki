@@ -35,7 +35,7 @@ There's also a Makefile for building a netlist for Osmond PCB, a BOM, and for cl
 ## Simulation
 For simulation, this project handles hierarchy in SPICE rather than gnetlist. Thus, in the Simulation directory, there is a
 gnetlistrc file containing the line `(hierarchy-traversal "disabled")`. The
-`spice-noqsi` back end does not you to use this approach: your project may instead allow gnetlist to
+`spice-noqsi` back end does not require you to use this approach: your project may instead allow gnetlist to
 flatten hierarchy and pass the flattened netlist to SPICE. Either approach
 works. 
 
