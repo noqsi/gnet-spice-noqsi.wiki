@@ -10,5 +10,9 @@ A more complicated design, suitable both for simulation and layout:
 
 [Board Project Tutorial](https://github.com/noqsi/gnet-spice-noqsi/wiki/Broadband-amplifier-board)
 
+You can also use this for IC design:
+
+[ASIC tutorial using Open-IP](https://github.com/noqsi/gnet-spice-noqsi/wiki/ASIC)
+
 Finally, the
 [Reference Document](https://github.com/noqsi/gnet-spice-noqsi/wiki/Reference)
