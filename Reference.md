@@ -97,4 +97,24 @@ QUAD_OPAMP | X1? #3 #2 #11 #4 #1 model-name@
 | | X4? #12 #13 #11 #4 #14 model-name@
 model | * refdes@
 
-The **include**, **spice-IO**, **INPUT**, **OUTPUT**, and **model** devices simply produce comments. Their functions are more indirect. The spice-noqsi backend does not currently handle the model= attribute the way earlier backends did.
+The prototypes for the **include**, **spice-IO**, **INPUT**, **OUTPUT**, and **model** devices simply produce comments. These do not represent circuit components.
+
+## Special devices
+**spice-IO**, **INPUT**, and **OUTPUT** devices represent connections to a **.SUBCKT** block. 
+
+To create subcircuits in a way compatible with the older *spice* and *spice-sdb* netlisters for gEDA or lepton, use **spice-IO** devices together with a **spice-subcircuit-LL** device. The connection ordering is determined by the numbering of the **refdes** attributes of the **spice-IO** devices.
+
+To create subcircuits in a way that's compatible with hierarchical expansion, use **INPUT** and **OUTPUT** devices. See the [Board Project Tutorial](https://github.com/noqsi/gnet-spice-noqsi/wiki/Broadband-amplifier-board) for an example of how to do this.
+
+## Special attributes
+
+The **file** attribute specifies a file to be included using a SPICE *.INCLUDE* command. It may be attached to any symbol that does not have a **graphical=1** attribute. Each file will be included only once.
+
+The **model** attribute specifies a one-line SPICE model. It may be attached to any symbol that does not have a **graphical=1** attribute. **model-name** and **type** attributes must also be attached to the symbol.
+Setting `model=bv=50 is=1e-13 n=1.05`, `model-name=DMOD`, and `type=D` yields the following diode model:
+
+`.MODEL DMOD D ( bv=50 is=1e-13 n=1.05 )`
+
+Identical models will appear only once in the output. Non-identical models with identical names will produce an error message. 
+
+The **include** and **model** devices are convenient places to attach these attributes. They serve no other function.
